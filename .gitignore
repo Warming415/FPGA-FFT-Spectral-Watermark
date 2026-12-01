@@ -1,0 +1,8 @@
+quartus/db/
+quartus/incremental_db/
+quartus/simulation/
+quartus/output_files/*
+!quartus/output_files/HDU_FFT_Orient.sof
+quartus/*.qws
+quartus/generate
+__pycache__/
